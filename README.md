@@ -1,3 +1,4 @@
+## Sharwari Amol Akre (sakre - 200600592)
 # Code Clone Detection with CodeBERT and t-SNE
 
 This project demonstrates how to generate embeddings of code snippets using the CodeBERT model and visualize them with t-SNE.  
